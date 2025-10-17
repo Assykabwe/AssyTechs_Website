@@ -1,0 +1,389 @@
+/* ==============================
+   Global Styles
+============================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f8f8fa;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ==============================
+   Header
+============================== */
+header {
+    background-color: #ffffff; /* White background, change if needed */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* subtle shadow */
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+header .container.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+/* Logo styling */
+.logo img {
+    height: 60px; /* adjust height */
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05); /* subtle zoom on hover */
+}
+/* Navigation links styling */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color:#0d6efd; /* accent color */
+}
+
+/* ==============================
+   Hero Section
+============================== */
+.hero {
+  background: linear-gradient(rgba(13, 109, 253, 0), rgba(13, 109, 253, 0)), 
+              url('assets/images/hero.jpg.png') no-repeat center center/cover;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background-color: #0d6efd;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #e2e6ea;
+  color: #0d6efd;
+}
+
+/* ==============================
+   Features Section
+============================== */
+.features {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.features h2 {
+  margin-bottom: 40px;
+  color: #0d6efd;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #f1f3f5;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background-color: #e9ecef;
+}
+
+/* ==============================
+    Countdown Section
+============================== */
+.countdown-section {
+    background-color: #0d6efd;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.countdown {
+    color: white;
+    /* Use Flexbox to align the countdown parts horizontally */
+    display: flex;
+    justify-content: center; /* Center the entire countdown block */
+    gap: 40px; /* Space between each time unit (Day, Hour, Minute, Second) */
+    margin-top: 20px;
+}
+
+.countdown > div {
+    /* Style for each time unit container (e.g., the div holding '00' and 'Days') */
+    display: flex; /* Make the number and label stack vertically within the unit */
+    flex-direction: column;
+    align-items: center;
+}
+
+.countdown .day,
+.countdown .hour,
+.countdown .minute,
+.countdown .second {
+    /* Style for the actual time numbers (span elements) */
+    font-size: 3rem; /* Make the number prominent */
+    font-weight: bold;
+    line-height: 1; /* Keep the vertical spacing tight */
+    margin-bottom: 5px;
+}
+
+.countdown p {
+    /* Style for the labels (Days, Hours, Minutes, Seconds) */
+    font-size: 1rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Optional: Add a media query for smaller screens to reduce the font size */
+@media (max-width: 600px) {
+    .countdown {
+        gap: 20px;
+    }
+    .countdown .day,
+    .countdown .hour,
+    .countdown .minute,
+    .countdown .second {
+        font-size: 2rem;
+    }
+}
+
+/* ==============================
+   Event Details + Form
+============================== */
+.event-details {
+  background: linear-gradient(rgba(13, 109, 253, 0), rgba(13, 109, 253, 0)), 
+              url('assets/images/hero.jpg.png') no-repeat center center/cover;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+.event-details .container h2{
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+.event-details .container p{
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+.registration {
+  padding: 40px 20px;
+}
+.registration .form-container h2{
+    color: #0d6efd;
+}
+.form-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button.btn {
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+}
+
+.payment {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #f1f3f5;
+}
+
+.payment h2 {
+  color: #0d6efd;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+/* Common button style for both gateways */
+.payment-btn {
+  display: inline-block;
+  background-color: #0d6efd; /* PayFast color */
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  margin: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.payment-btn:hover {
+  background-color: #084298;
+}
+
+/* PayU button variant */
+.payment-btn.alt {
+  background-color: #198754; /* green for PayU */
+}
+
+.payment-btn.alt:hover {
+  background-color: #146c43;
+}
+
+/* Optional: spacing between multiple forms */
+.payment-form {
+  display: inline-block;
+  margin: 10px;
+}
+
+.note {
+  font-size: 0.9rem;
+  margin-top: 15px;
+  color: #555;
+}
+
+/* ==============================
+   Footer
+============================== */
+footer {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 15px 10px;
+  margin-top: 30px;
+}
+
+#registration-status {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.logout-btn {
+  margin-top: 20px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #c82333;
+}
+
+/* ==============================
+   Mobile Navigation Menu
+============================== */
+.menu-icon {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #0d6efd;
+  transition: transform 0.3s ease;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .btn {
+    padding: 8px 20px;
+  }
+  .menu-icon {
+    display: block;
+    margin-left: auto; /* Push to the right */
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 15px;
+    position: absolute;
+    top: 100%;
+    right: 1%;
+    background-color: #fff;
+    width: 200px;
+    /*padding-left: 100px;*/
+    padding: 15px 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+    /* Animation setup */
+    opacity: 0;
+    transform: translateY(-20px);
+    pointer-events: none;
+    transition: all 0.3s ease;
+  }
+
+  /* Active (open) menu */
+  nav ul.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+}
+

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join Assy Techs Innovation Summit 2025. Register for workshops, networking, and inspiring talks in technology and software.">
+  <title>Event Registration | Assy Techs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ==============================
+       Header
+  =============================== -->
+  <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">
+            <img src="assets/images/AssyTechsLogo.png" alt="Assy Techs Logo">
+            </a>
+
+            <nav id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="event.html"  class="active">Event</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            </nav>
+
+            <div class="menu-icon" id="menu-icon">&#9776;</div>
+        </div>
+    </header>
+
+  <!-- ==============================
+       Event Details
+  =============================== -->
+  <section class="event-details">
+    <div class="container">
+      <h2>Assy Techs Innovation Summit 2025</h2>
+      <p>
+        Join us for a day of innovation, collaboration, and inspiration!  
+        Register below to secure your spot at the premier tech event of the year.
+      </p>
+      <p><strong>Date:</strong> 20–21 November 2025 | <strong>Location:</strong> Virtual / Online</p>
+    </div>
+  </section>
+
+  <!-- ==============================
+       Registration Form
+  =============================== -->
+  <section class="registration">
+    <div class="container form-container">
+      <h2>Register for the Event</h2>
+      <form action="#" method="post" id="registerForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+        </div>
+
+        <div class="form-group">
+          <label for="ticket">Ticket Type</label>
+          <select id="ticket" name="ticket" required>
+            <option value="">-- Select Ticket Type --</option>
+            <option value="standard">Standard - R300</option>
+            <option value="vip">VIP - R500</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Submit Registration</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==============================
+       Payment Section
+  =============================== -->
+    <section class="payment">
+        <h2>Register & Secure Your Spot</h2>
+
+        <!-- Registration status message -->
+        <p id="registration-status" class="note"></p>
+
+        <!-- ===== PayFast Payment Form (Demo) ===== -->
+        <form action="https://sandbox.payfast.co.za/eng/process" method="post" class="payment-form">
+            <input type="hidden" name="merchant_id" value="DEMO_MERCHANT_ID">
+            <input type="hidden" name="merchant_key" value="DEMO_MERCHANT_KEY">
+            <input type="hidden" name="amount" value="300">
+            <input type="hidden" name="item_name" value="Standard Ticket">
+            <input type="hidden" name="return_url" value="success.html">
+            <input type="hidden" name="cancel_url" value="cancel.html">
+            <input type="hidden" name="notify_url" value="notify.php">
+            <button type="submit" class="payment-btn">Pay with PayFast</button>
+        </form>
+
+        <!-- ===== PayU Payment Form (Demo) ===== -->
+        <form action="https://sandbox.payu.co.za/transaction/init" method="post" class="payment-form">
+            <input type="hidden" name="merchant_id" value="DEMO_PAYU_ID">
+            <input type="hidden" name="amount" value="300">
+            <input type="hidden" name="item_name" value="Standard Ticket">
+            <input type="hidden" name="return_url" value="success.html">
+            <input type="hidden" name="cancel_url" value="cancel.html">
+            <button type="submit" class="payment-btn alt">Pay with PayU</button>
+        </form>
+
+        <p class="note">Secure online payments powered by trusted gateways (Demo).</p>
+    </section>
+  <!-- ==============================
+       Footer
+  =============================== -->
+  <footer>
+    <p>&copy; 2025 Assy Techs | Designed by Assy Kayiba</p>
+  </footer>
+
+  <!-- Registration Script -->
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const ticket = document.getElementById('ticket').value;
+
+            if (name && ticket) {
+            // Save registration info
+            localStorage.setItem("assytechs_registered", "true");
+
+            alert(` Thank you ${name}! Your ${ticket} ticket registration is confirmed.`);
+            this.reset();
+
+            // Optional: redirect back to homepage to continue payment
+            setTimeout(() => {
+                window.location.href = "index.html";
+            }, 1000);
+            }
+        });
+    </script>
+
+  <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+        (function(){
+        var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+        s1.async=true;
+        s1.src='https://embed.tawk.to/68f0c83ffb4ca2194c824503/1j7m8sem5';
+        s1.charset='UTF-8';
+        s1.setAttribute('crossorigin','*');
+        s0.parentNode.insertBefore(s1,s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+</body>
+</html>

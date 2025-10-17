@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join Assy Techs Innovation Summit 2025. Register for workshops, networking, and inspiring talks in technology and software.">
+  <title>Contact | Assy Techs</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Header -->
+    <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">
+            <img src="assets/images/AssyTechsLogo.png" alt="Assy Techs Logo">
+            </a>
+
+            <nav id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="event.html">Event</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            </nav>
+
+            <div class="menu-icon" id="menu-icon">&#9776;</div>
+        </div>
+    </header>
+
+
+  <!-- Contact Section -->
+  <section class="registration">
+    <div class="form-container">
+      <h2>Contact Us</h2>
+      <form>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <input type="text" id="message" placeholder="Type your message..." required>
+        </div>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==============================
+       Payment Section
+  =============================== -->
+    <section class="payment">
+        <h2>Register & Secure Your Spot</h2>
+
+        <!-- Registration status message -->
+        <p id="registration-status" class="note"></p>
+
+        <!-- ===== PayFast Payment Form (Demo) ===== -->
+        <form action="https://sandbox.payfast.co.za/eng/process" method="post" class="payment-form">
+            <input type="hidden" name="merchant_id" value="DEMO_MERCHANT_ID">
+            <input type="hidden" name="merchant_key" value="DEMO_MERCHANT_KEY">
+            <input type="hidden" name="amount" value="300">
+            <input type="hidden" name="item_name" value="Standard Ticket">
+            <input type="hidden" name="return_url" value="success.html">
+            <input type="hidden" name="cancel_url" value="cancel.html">
+            <input type="hidden" name="notify_url" value="notify.php">
+            <button type="submit" class="payment-btn">Pay with PayFast</button>
+        </form>
+
+        <!-- ===== PayU Payment Form (Demo) ===== -->
+        <form action="https://sandbox.payu.co.za/transaction/init" method="post" class="payment-form">
+            <input type="hidden" name="merchant_id" value="DEMO_PAYU_ID">
+            <input type="hidden" name="amount" value="300">
+            <input type="hidden" name="item_name" value="Standard Ticket">
+            <input type="hidden" name="return_url" value="success.html">
+            <input type="hidden" name="cancel_url" value="cancel.html">
+            <button type="submit" class="payment-btn alt">Pay with PayU</button>
+        </form>
+
+        <p class="note">Secure online payments powered by trusted gateways (Demo).</p>
+    </section>
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Assy Techs | Designed by Assy Kayiba</p>
+  </footer>
+
+  <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+        (function(){
+        var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+        s1.async=true;
+        s1.src='https://embed.tawk.to/68f0c83ffb4ca2194c824503/1j7m8sem5';
+        s1.charset='UTF-8';
+        s1.setAttribute('crossorigin','*');
+        s0.parentNode.insertBefore(s1,s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+
+</body>
+</html>
